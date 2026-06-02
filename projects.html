@@ -4,143 +4,255 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects - Weston Jackson</title>
-  <link rel="stylesheet" href="css/modern.css" />
+  <title>Projects — Weston Jackson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/modern.css">
 </head>
 
 <body>
+  <canvas id="bg-canvas"></canvas>
+
   <nav>
-    <div class="container">
-      <a href="index.html" class="nav-brand">WJ</a>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="stuff.html">Resources</a></li>
-        <li><a href="pdfs/weston-resume.pdf">Resume</a></li>
-      </ul>
-    </div>
+    <a href="index.html" class="nav-brand">Weston Jackson</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="pdfs/weston-resume.pdf" target="_blank">Resume</a></li>
+    </ul>
   </nav>
 
-  <main>
-    <div class="container">
-      <h2>Projects</h2>
-      
-      <div class="projects-grid">
-        <div class="project-card">
-          <div class="project-year">2022</div>
-          <h4>Wordle Solver</h4>
-          <p>Tool that solves Wordle in 3.63 guesses on average. Calculates the distribution of letters per-position in the corpus and chooses the candidate that maximizes the joint probability.</p>
-          <div class="project-links">
-            <a href="https://github.com/westonjackson/wordle_solver/blob/main/Wordle_Solver.ipynb">Colab Notebook</a>
-          </div>
-        </div>
+  <main class="projects-main">
+    <div class="projects-header">
+      <h1>Projects</h1>
+    </div>
 
-        <div class="project-card">
-          <div class="project-year">2021</div>
-          <h4>Fantasy Basketball Optimization</h4>
-          <p>Formulates Fantasy Basketball 9CAT lineup selection as an Integer Programming Problem. Allows users to specify a list of players and solves the corresponding optimization problem.</p>
-          <div class="project-links">
-            <a href="https://github.com/westonjackson/fantasy-basketball/blob/main/fantasy.ipynb">Colab Notebook</a>
-          </div>
-        </div>
+    <div class="project-list">
 
-        <div class="project-card">
-          <div class="project-year">2019</div>
-          <h4>Approximate Near Neighbor Search under l-infinity</h4>
-          <p>Covers Indyk's data structure for l-infinity approximate near neighbor search. Proposes two alternative data structures for c-ANN under l-infinity for low-dimensional spaces and covers hardness of c-ANN.</p>
-          <div class="project-links">
-            <a href="pdfs/AdvancedDataStructuresProject.pdf">Paper</a>
-          </div>
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2026</span>
+          <h3 class="project-title">NYC Rent vs Buy Calculator</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
         </div>
-
-        <div class="project-card">
-          <div class="project-year">2019</div>
-          <h4>Identity Testing</h4>
-          <p>Survey on sublinear algorithms for identity and uniformity testing. Includes upper and lower bounds for collision-based, coincidence-based, and instance-optimal testers.</p>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Interactive calculator that computes the equivalent net monthly rent of owning a NYC property across holding periods from 1–30 years, accounting for closing costs, tax deductions, opportunity cost, and capital gains treatment.</p>
           <div class="project-links">
-            <a href="pdfs/AlgorithmsForMassiveDataFinal.pdf">Paper</a>
+            <a href="https://westonjackson.github.io/nyc-rent-vs-buy" target="_blank" rel="noopener">Visit Site</a>
           </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2018</div>
-          <h4>Deep Learning for Network Traffic Classification</h4>
-          <p>Predicts Server Name Identification (SNI) using HTTPS features. Compares machine learning and deep learning classifiers including Random Forest, CNN, RNN, CNN-RNN, and Ensemble methods.</p>
-          <div class="project-links">
-            <a href="pdfs/Deep_Learning.pdf">Paper</a>
-            <a href="pdfs/Deep_Learning_Poster.pdf">Poster</a>
-            <a href="https://github.com/niloofarbayat/NetworkClassification">Repository</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2017</div>
-          <h4>Microbiome Clustering</h4>
-          <p>Uses unsupervised machine learning to analyze microbiome samples. Advised by Professor Itsik Pe'er at Columbia. Published in Journal of Healthcare Engineering, vol. 2017.</p>
-          <div class="project-links">
-            <a href="pdfs/2_Way_k_Means_Final.pdf">Paper</a>
-            <a href="https://github.com/westonjackson/2-Way-Cluster-Assignment">Repository</a>
-            <a href="https://www.youtube.com/watch?v=4DuilMhw7Uk">Video</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2017</div>
-          <h4>First-Order Optimization Methods</h4>
-          <p>Survey on properties of first-order methods including naive and accelerated gradient descent, mirror descent, and SGD. Covers Katyusha, variance reduction, linear coupling, and momentum.</p>
-          <div class="project-links">
-            <a href="pdfs/first_order_survey.pdf">Paper</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2017</div>
-          <h4>Faster Linear Programming</h4>
-          <p>Survey on methods for fast linear programming, focusing on the evolution of interior point methods over the last thirty years.</p>
-          <div class="project-links">
-            <a href="pdfs/AdvancedAlgorithmsFinal.pdf">Paper</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2017</div>
-          <h4>Alarm Fatigue</h4>
-          <p>Explores the issue of alarm fatigue in physiological monitoring systems in hospitals, approaching the problem from a machine learning perspective.</p>
-          <div class="project-links">
-            <a href="pdfs/Alarm_Fatigue.pdf">Paper</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2016</div>
-          <h4>TeapotCollector5000</h4>
-          <p>Final project for Computer Graphics, created with OpenGL and GLUT frameworks. An interactive 3D graphics application.</p>
-          <div class="project-links">
-            <a href="https://github.com/westonjackson/TeapotDeath5000">Repository</a>
-          </div>
-        </div>
-
-        <div class="project-card">
-          <div class="project-year">2015</div>
-          <h4>LinkedIn Scraper</h4>
-          <p>Uses Google Search and Selenium Webdriver to find LinkedIn profiles matching desired keywords. Automated profile discovery tool.</p>
-          <div class="project-links">
-            <a href="https://github.com/westonjackson/LinkedinScraper2">Repository</a>
-          </div>
-        </div>
+        </div></div></div>
       </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2025</span>
+          <h3 class="project-title">Barry E. Jackson Art</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Website for Barry E. Jackson, a contemporary fine artist. Built to showcase his portfolio and connect collectors with his work.</p>
+          <div class="project-links">
+            <a href="https://barryejacksonart.com" target="_blank" rel="noopener">Visit Site</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2022</span>
+          <h3 class="project-title">Wordle Solver</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Tool that solves Wordle in 3.63 guesses on average. Calculates the distribution of letters per-position in the corpus and chooses the candidate that maximizes the joint probability.</p>
+          <div class="project-links">
+            <a href="https://github.com/westonjackson/wordle_solver/blob/main/Wordle_Solver.ipynb" target="_blank" rel="noopener">Colab Notebook</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2021</span>
+          <h3 class="project-title">Fantasy Basketball Optimization</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Formulates Fantasy Basketball 9CAT lineup selection as an Integer Programming Problem. Allows users to specify a list of players and solves the corresponding optimization problem.</p>
+          <div class="project-links">
+            <a href="https://github.com/westonjackson/fantasy-basketball/blob/main/fantasy.ipynb" target="_blank" rel="noopener">Colab Notebook</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2019</span>
+          <h3 class="project-title">Approximate Near Neighbor Search under &#x2113;<sub>&#x221e;</sub></h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Covers Indyk's data structure for &#x2113;<sub>&#x221e;</sub> approximate near neighbor search. Proposes two alternative data structures for c-ANN under &#x2113;<sub>&#x221e;</sub> for low-dimensional spaces and covers hardness of c-ANN.</p>
+          <div class="project-links">
+            <a href="pdfs/AdvancedDataStructuresProject.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2019</span>
+          <h3 class="project-title">Identity Testing</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Survey on sublinear algorithms for identity and uniformity testing. Includes upper and lower bounds for collision-based, coincidence-based, and instance-optimal testers.</p>
+          <div class="project-links">
+            <a href="pdfs/AlgorithmsForMassiveDataFinal.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2018</span>
+          <h3 class="project-title">Deep Learning for Network Traffic Classification</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Predicts Server Name Identification (SNI) using HTTPS features. Compares machine learning and deep learning classifiers including Random Forest, CNN, RNN, CNN-RNN, and Ensemble methods.</p>
+          <div class="project-links">
+            <a href="pdfs/Deep_Learning.pdf" target="_blank" rel="noopener">Paper</a>
+            <a href="pdfs/Deep_Learning_Poster.pdf" target="_blank" rel="noopener">Poster</a>
+            <a href="https://github.com/niloofarbayat/NetworkClassification" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2017</span>
+          <h3 class="project-title">Microbiome Clustering</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Uses unsupervised machine learning to analyze microbiome samples. Advised by Professor Itsik Pe'er at Columbia. Published in Journal of Healthcare Engineering, vol. 2017.</p>
+          <div class="project-links">
+            <a href="pdfs/2_Way_k_Means_Final.pdf" target="_blank" rel="noopener">Paper</a>
+            <a href="https://github.com/westonjackson/2-Way-Cluster-Assignment" target="_blank" rel="noopener">Repository</a>
+            <a href="https://www.youtube.com/watch?v=4DuilMhw7Uk" target="_blank" rel="noopener">Video</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2017</span>
+          <h3 class="project-title">First-Order Optimization Methods</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Survey on properties of first-order methods including naive and accelerated gradient descent, mirror descent, and SGD. Covers Katyusha, variance reduction, linear coupling, and momentum.</p>
+          <div class="project-links">
+            <a href="pdfs/first_order_survey.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2017</span>
+          <h3 class="project-title">Faster Linear Programming</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Survey on methods for fast linear programming, focusing on the evolution of interior point methods over the last thirty years.</p>
+          <div class="project-links">
+            <a href="pdfs/AdvancedAlgorithmsFinal.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2017</span>
+          <h3 class="project-title">Alarm Fatigue</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Explores the issue of alarm fatigue in physiological monitoring systems in hospitals, approaching the problem from a machine learning perspective.</p>
+          <div class="project-links">
+            <a href="pdfs/Alarm_Fatigue.pdf" target="_blank" rel="noopener">Paper</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2016</span>
+          <h3 class="project-title">TeapotCollector5000</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Final project for Computer Graphics, created with OpenGL and GLUT frameworks. An interactive 3D graphics application.</p>
+          <div class="project-links">
+            <a href="https://github.com/westonjackson/TeapotDeath5000" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </div></div></div>
+      </div>
+
+      <div class="project-item">
+        <div class="project-row" tabindex="0" role="button" aria-expanded="false">
+          <span class="project-year">2015</span>
+          <h3 class="project-title">LinkedIn Scraper</h3>
+          <span class="row-toggle" aria-hidden="true">+</span>
+        </div>
+        <div class="project-body"><div class="project-body-inner"><div class="project-content">
+          <p class="project-desc">Uses Google Search and Selenium Webdriver to find LinkedIn profiles matching desired keywords. Automated profile discovery tool.</p>
+          <div class="project-links">
+            <a href="https://github.com/westonjackson/LinkedinScraper2" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </div></div></div>
+      </div>
+
     </div>
   </main>
 
   <footer>
-    <div class="footer-content">
-      <div></div>
+    <div class="footer-inner">
       <ul class="footer-links">
         <li><a href="https://github.com/westonjackson">GitHub</a></li>
         <li><a href="https://www.linkedin.com/pub/weston-jackson/79/92b/b77/">LinkedIn</a></li>
       </ul>
+      <span class="footer-copy">westonjackson.github.io</span>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.project-item').forEach(function (item) {
+        var row = item.querySelector('.project-row');
+
+        item.querySelectorAll('a').forEach(function (a) {
+          a.addEventListener('click', function (e) { e.stopPropagation(); });
+        });
+
+        function toggle() {
+          var isOpen = item.classList.contains('expanded');
+          item.classList.toggle('expanded', !isOpen);
+          row.setAttribute('aria-expanded', String(!isOpen));
+        }
+
+        row.addEventListener('click', toggle);
+        row.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+    })();
+  </script>
+
+  <script src="js/particles.js"></script>
 </body>
 
 </html>

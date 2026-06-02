@@ -4,44 +4,52 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Weston Jackson - Software Engineer</title>
-  <link rel="stylesheet" href="css/modern.css" />
+  <title>Weston Jackson</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/modern.css">
 </head>
 
 <body>
+  <canvas id="bg-canvas"></canvas>
+
   <nav>
-    <div class="container">
-      <a href="index.html" class="nav-brand">WJ</a>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="stuff.html">Resources</a></li>
-        <li><a href="pdfs/weston-resume.pdf">Resume</a></li>
-      </ul>
-    </div>
+    <a href="index.html" class="nav-brand">Weston Jackson</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="pdfs/weston-resume.pdf" target="_blank">Resume</a></li>
+    </ul>
   </nav>
 
-  <main>
-    <div class="container">
-      <section class="hero">
-        <h1>Weston Jackson</h1>
-        <img src="img/NewZealand.jpg" alt="Weston Jackson">
-        <p style="margin-top: 2rem; max-width: 700px; margin-left: auto; margin-right: auto;">
-          Software Engineer at Google. Passionate about machine learning, optimization, and algorithms. Based in New York City.
-        </p>
-      </section>
+  <main class="home-main">
+    <div class="hero">
+      <div class="hero-photo-wrap">
+        <img src="img/NewZealand.jpg" alt="Weston Jackson" class="hero-photo">
+      </div>
+      <p class="hero-bio">
+        Software Engineer at Google.<br>
+        ML, optimization, and algorithms. New York City.
+      </p>
+      <div class="hero-links">
+        <a href="https://github.com/westonjackson" class="hero-link">GitHub</a>
+        <a href="https://www.linkedin.com/pub/weston-jackson/79/92b/b77/" class="hero-link">LinkedIn</a>
+      </div>
     </div>
   </main>
 
   <footer>
-    <div class="footer-content">
-      <div></div>
+    <div class="footer-inner">
       <ul class="footer-links">
         <li><a href="https://github.com/westonjackson">GitHub</a></li>
         <li><a href="https://www.linkedin.com/pub/weston-jackson/79/92b/b77/">LinkedIn</a></li>
       </ul>
+      <span class="footer-copy">westonjackson.github.io</span>
     </div>
   </footer>
+
+  <script src="js/particles.js"></script>
 </body>
 
 </html>
